@@ -1,0 +1,12 @@
+{
+  "name": "todo-list-typescript",
+  "version": "1.0.0",
+  "description": "To-Do List application developed in TypeScript",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List - Kotlin/JS Version</title>
+    <link rel="stylesheet" href="../style.css">
+  </head>
+  <body>
+    <div class="container">
+        <h1>📋 Minha Lista de Tarefas (Kotlin/JS)</h1>
+        
+        <div class="input-section">
+            <input 
+                type="text" 
+                id="taskInput" 
+                placeholder="Digite uma nova tarefa..." 
+                class="task-input"
+            >
+            <button id="addBtn" class="btn-add">Adicionar</button>
+        </div>
+
+        <div class="stats">
+            <p id="pendingCount">Tarefas Pendentes: <span>0</span></p>
+            <p id="totalCount">Total: <span>0</span></p>
+        </div>
+
+        <ul id="taskList" class="task-list">
+            <!-- Tarefas serão inseridas aqui dinamicamente -->
+        </ul>
+
+        <div id="emptyMessage" class="empty-message">
+            Nenhuma tarefa ainda. Adicione uma para começar! ✨
+        </div>
+    </div>
+
+    <script src="kotlin-js-1.0.0-beta.min.js"></script>
+  </body>
+</html>
